@@ -47,7 +47,7 @@ Projekt kann direkt in einer Java IDE (z. B. IntelliJ) geöffnet und über die `
 
 ## 💡 Idee
 
-Dieses Projekt wurde entwickelt, um:
+Dieses Projekt wurde am Anfang meines Informatik Studiums entwickelt, um:
 - Java Grundlagen zu lernen und zu verstehen
 - Spielmechaniken kombiniert zu betrachten
 - und eine GUI-Anwendung in Java auszuprobieren
